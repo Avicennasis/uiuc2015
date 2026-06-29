@@ -82,7 +82,7 @@ $(document).ready(function () {
 	//.parallax(xPosition, speedFactor, outerHeight) options:
 	//xPosition - Horizontal position of the element
 	//inertia - speed to move relative to vertical scroll. Example: 0.1 is one tenth the speed of scrolling, 2 is twice the speed of scrolling
-	//outerHeight (true/false) - Whether or not jQuery should use it's outerHeight option to determine when a section is in the viewport
+	//outerHeight (true/false) - Whether or not jQuery should use its outerHeight option to determine when a section is in the viewport
 	$('#intro').parallax("50%", 0.1);
 	$('#venue').parallax("50%", 0.02);
 	
@@ -155,7 +155,7 @@ $(document).ready(function () {
 	// Contact Form //
 	$('#contactform').validationEngine();
     
-    // send the form by ajax when sumbitted
+    // send the form by ajax when submitted
     $('#contactform').submit(function(e){
         e.preventDefault();
         var submitUrl = $(this).attr('action');
